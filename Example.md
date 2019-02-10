@@ -1,1 +1,1 @@
-[[images/example.png]]
+![](https://github.com/AbdullrahmanAlzeidi/Simple-Bezier-Curve-OpenGL/blob/master/images/example.png?raw=true)
